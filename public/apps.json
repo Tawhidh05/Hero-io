@@ -1,0 +1,218 @@
+[
+  {
+    "image": "https://i.imgur.com/1A2B3C4.png",
+    "title": "PhotoSnap Pro",
+    "companyName": "PixelForge Studio",
+    "id": 1,
+    "description": "A powerful photo editing app with AI-enhanced filters, layers, and professional retouching tools for creators on the go.",
+    "size": 87,
+    "reviews": 14320,
+    "ratingAvg": 4.6,
+    "downloads": 2400000,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 380 },
+      { "name": "3 star", "count": 950 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 8580 }
+    ]
+  },
+  {
+    "image": "https://i.imgur.com/2B3C4D5.png",
+    "title": "TaskFlow",
+    "companyName": "Productive Minds Inc.",
+    "id": 2,
+    "description": "Stay organized and boost productivity with smart task management, team collaboration boards, and deadline reminders.",
+    "size": 45,
+    "reviews": 9870,
+    "ratingAvg": 4.4,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 290 },
+      { "name": "3 star", "count": 870 },
+      { "name": "4 star", "count": 3200 },
+      { "name": "5 star", "count": 5330 }
+    ]
+  },
+  {
+    "image": "https://i.imgur.com/3C4D5E6.png",
+    "title": "BeatMaker X",
+    "companyName": "SoundWave Labs",
+    "id": 3,
+    "description": "Create professional beats and music tracks with a full-featured sequencer, virtual instruments, and cloud export options.",
+    "size": 134,
+    "reviews": 7650,
+    "ratingAvg": 4.7,
+    "downloads": 960000,
+    "ratings": [
+      { "name": "1 star", "count": 95 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 520 },
+      { "name": "4 star", "count": 2100 },
+      { "name": "5 star", "count": 4795 }
+    ]
+  },
+  {
+    "image": "https://i.imgur.com/4D5E6F7.png",
+    "title": "FitTrack Ultra",
+    "companyName": "HealthSync Co.",
+    "id": 4,
+    "description": "Track workouts, calories, sleep, and heart rate in one place. Personalized fitness plans powered by AI coaching.",
+    "size": 62,
+    "reviews": 21430,
+    "ratingAvg": 4.5,
+    "downloads": 5100000,
+    "ratings": [
+      { "name": "1 star", "count": 430 },
+      { "name": "2 star", "count": 670 },
+      { "name": "3 star", "count": 1850 },
+      { "name": "4 star", "count": 7200 },
+      { "name": "5 star", "count": 11280 }
+    ]
+  },
+  {
+    "image": "https://i.imgur.com/5E6F7G8.png",
+    "title": "CodeNest",
+    "companyName": "DevCraft Technologies",
+    "id": 5,
+    "description": "A mobile-friendly code editor with syntax highlighting, Git integration, live preview, and support for 50+ languages.",
+    "size": 78,
+    "reviews": 5340,
+    "ratingAvg": 4.3,
+    "downloads": 720000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 210 },
+      { "name": "3 star", "count": 640 },
+      { "name": "4 star", "count": 1750 },
+      { "name": "5 star", "count": 2620 }
+    ]
+  },
+  {
+    "image": "https://i.imgur.com/6F7G8H9.png",
+    "title": "SpendWise",
+    "companyName": "FinEdge Solutions",
+    "id": 6,
+    "description": "Manage your personal finances effortlessly with budget tracking, expense categorization, and monthly spending insights.",
+    "size": 39,
+    "reviews": 18760,
+    "ratingAvg": 4.2,
+    "downloads": 3300000,
+    "ratings": [
+      { "name": "1 star", "count": 620 },
+      { "name": "2 star", "count": 890 },
+      { "name": "3 star", "count": 2400 },
+      { "name": "4 star", "count": 6100 },
+      { "name": "5 star", "count": 8750 }
+    ]
+  },
+  {
+    "image": "https://i.imgur.com/7G8H9I0.png",
+    "title": "LinguaLeap",
+    "companyName": "Polyglot Apps Ltd.",
+    "id": 7,
+    "description": "Learn any of 40+ languages through gamified lessons, AI conversation practice, and real-time pronunciation feedback.",
+    "size": 91,
+    "reviews": 33100,
+    "ratingAvg": 4.8,
+    "downloads": 8700000,
+    "ratings": [
+      { "name": "1 star", "count": 310 },
+      { "name": "2 star", "count": 490 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 8700 },
+      { "name": "5 star", "count": 22200 }
+    ]
+  },
+  {
+    "image": "https://i.imgur.com/8H9I0J1.png",
+    "title": "CloudVault",
+    "companyName": "NimbusStack Corp.",
+    "id": 8,
+    "description": "Secure cloud storage with end-to-end encryption, automatic photo backup, cross-device sync, and 1TB free storage.",
+    "size": 53,
+    "reviews": 11200,
+    "ratingAvg": 4.1,
+    "downloads": 4500000,
+    "ratings": [
+      { "name": "1 star", "count": 740 },
+      { "name": "2 star", "count": 980 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 3800 },
+      { "name": "5 star", "count": 3580 }
+    ]
+  },
+  {
+    "image": "https://i.imgur.com/9I0J1K2.png",
+    "title": "MindCalm",
+    "companyName": "Serene Digital",
+    "id": 9,
+    "description": "Guided meditation, breathing exercises, and sleep stories to reduce stress and improve mental wellness daily.",
+    "size": 47,
+    "reviews": 26500,
+    "ratingAvg": 4.9,
+    "downloads": 6200000,
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 240 },
+      { "name": "3 star", "count": 890 },
+      { "name": "4 star", "count": 5900 },
+      { "name": "5 star", "count": 19290 }
+    ]
+  },
+  {
+    "image": "https://i.imgur.com/0J1K2L3.png",
+    "title": "ShopRadar",
+    "companyName": "Cartly Ventures",
+    "id": 10,
+    "description": "Compare prices across hundreds of online stores, track price drops, and get deal alerts for your wishlist items.",
+    "size": 34,
+    "reviews": 8430,
+    "ratingAvg": 4.0,
+    "downloads": 1500000,
+    "ratings": [
+      { "name": "1 star", "count": 510 },
+      { "name": "2 star", "count": 720 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 2800 }
+    ]
+  },
+  {
+    "image": "https://i.imgur.com/1K2L3M4.png",
+    "title": "RouteRover",
+    "companyName": "MapSphere Inc.",
+    "id": 11,
+    "description": "Offline-capable GPS navigation with real-time traffic, road hazard alerts, speed camera warnings, and trip planning.",
+    "size": 116,
+    "reviews": 19850,
+    "ratingAvg": 4.5,
+    "downloads": 7800000,
+    "ratings": [
+      { "name": "1 star", "count": 370 },
+      { "name": "2 star", "count": 540 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 6500 },
+      { "name": "5 star", "count": 10540 }
+    ]
+  },
+  {
+    "image": "https://i.imgur.com/2L3M4N5.png",
+    "title": "NewsBlend",
+    "companyName": "CurateMedia Group",
+    "id": 12,
+    "description": "Personalized news aggregator that curates top stories from trusted sources based on your reading habits and interests.",
+    "size": 28,
+    "reviews": 6720,
+    "ratingAvg": 4.3,
+    "downloads": 2100000,
+    "ratings": [
+      { "name": "1 star", "count": 190 },
+      { "name": "2 star", "count": 310 },
+      { "name": "3 star", "count": 870 },
+      { "name": "4 star", "count": 2250 },
+      { "name": "5 star", "count": 3100 }
+    ]
+  }
+]
