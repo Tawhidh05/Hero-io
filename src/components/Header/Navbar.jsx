@@ -2,6 +2,7 @@ import React from 'react';
 import '../../index.css'
 import { IoLogoGithub } from "react-icons/io5";
 import LogoPng from "../../assets/logo.png";
+import { NavLink } from 'react-router';
 
 const Navbar = () => {
    
@@ -31,9 +32,9 @@ const Navbar = () => {
     <a className="font-bold text-md pl-1 bg-linear-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">HERO.IO</a>
   </div>
   <div className="navbar-center hidden lg:flex text-black text-sm font-medium gap-10">
-      <a className='isActive'>Home</a>
-      <a>Apps</a>
-      <a>Installation</a>
+      <NavLink to='/' className='isActive'>Home</NavLink>
+      <NavLink to='/Apps'>Apps</NavLink>
+      <NavLink to="/Installation">Installation</NavLink>
   </div>
   <div className="navbar-end">
     <a className="btn shadow-none border-none bg-linear-to-r from-[#632EE3] to-[#9F62F2]">
