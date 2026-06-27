@@ -78,3 +78,4 @@ Hero.io is a modern app discovery and management platform where users can browse
 | **React Router** | Client-side routing and active link handling |
 | **Tailwind CSS** | Utility-first responsive styling |
 | **DaisyUI** | Pre-built Tailwind component library |
+| **Node.js** | JavaScript runtime environment |
