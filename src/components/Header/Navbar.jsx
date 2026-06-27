@@ -88,10 +88,10 @@ const Navbar = () => {
       </div>
 
       <div className="navbar-end">
-        <a className="btn shadow-none border-none bg-linear-to-r from-[#632EE3] to-[#9F62F2]">
+        <Link to='https://github.com/Tawhidh05/Hero-io' className="btn shadow-none border-none bg-linear-to-r from-[#632EE3] to-[#9F62F2]">
           <IoLogoGithub className="text-xl" />
           Contribute
-        </a>
+        </Link>
       </div>
 
     </div>
