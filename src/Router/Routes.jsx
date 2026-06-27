@@ -22,6 +22,7 @@ import ErrorPage from '../pages/ErrorPage/ErrorPage'
       {
          path:'/Apps',
          Component: Apps,
+         loader: () => fetch('/apps.json'),
       },
       {
          path:'/Installation',

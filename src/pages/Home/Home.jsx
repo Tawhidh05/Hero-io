@@ -3,12 +3,12 @@ import React from 'react';
 import { IoLogoGooglePlaystore } from "react-icons/io5";
 import { FaAppStoreIos } from "react-icons/fa";
 import AppsCard from '../../components/AppsCard/AppsCard';
-import { useLoaderData } from 'react-router';
+import { Link, useLoaderData } from 'react-router';
+import Apps from '../Apps/Apps';
 
 
 const Home = () => {
     const apps = useLoaderData()
-    console.log(apps)
     return (
         <>
             <div className='flex flex-col justify-center bg-white pt-12'>
@@ -62,6 +62,10 @@ const Home = () => {
                     ))}
                 </div>
                 </div>
+            </div>
+            <div className='bg-gray-100 pb-12 flex justify-center'>
+                <Link to='Apps' className="btn shadow-none border-none bg-linear-to-r from-[#632EE3] to-[#9F62F2]">
+                    Show All</Link>
             </div>
         </>
     );

@@ -5,11 +5,13 @@ import Footer from '../../components/Footer/Footer';
 
 const Root = () => {
     return (
-        <div>
-            <Navbar></Navbar>
-            <Outlet></Outlet>
-            <Footer></Footer>
-        </div>
+        <div className="flex flex-col min-h-screen"> 
+      <Navbar />
+      <main className="flex-1"> 
+        <Outlet />
+      </main>
+      <Footer />
+    </div>
     );
 };
 
